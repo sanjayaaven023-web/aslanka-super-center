@@ -2,26 +2,10 @@
   "id": "/aslanka-super-center/",
   "name": "A.s.lanka super center",
   "short_name": "A.s.lanka",
-  "description": "A.s.lanka Super Center Online Shopping Store",
   "start_url": "/aslanka-super-center/",
   "scope": "/aslanka-super-center/",
   "display": "standalone",
-  "orientation": "portrait",
   "background_color": "#101010",
   "theme_color": "#000000",
-  "lang": "si",
-  "icons": [
-    {
-      "src": "/aslanka-super-center/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/aslanka-super-center/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    }
-  ]
+  "icons": []
 }
