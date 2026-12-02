@@ -2,10 +2,12 @@
   "id": "/aslanka-super-center/",
   "name": "A.s.lanka super center",
   "short_name": "A.s.lanka",
+  "description": "A.s.lanka Super Center Online Shopping Store",
   "start_url": "/aslanka-super-center/",
   "scope": "/aslanka-super-center/",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#101010",
   "theme_color": "#000000",
-  "icons": []
+  "lang": "si"
 }
