@@ -1,3 +1,4 @@
+
 {
   "id": "/aslanka-super-center/",
   "name": "A.s.lanka super center",
@@ -10,11 +11,12 @@
   "background_color": "#101010",
   "theme_color": "#000000",
   "lang": "si",
-}"icons": [
-  {
-    "src": "/aslanka-super-center/icon.svg",
-    "sizes": "any",
-    "type": "image/svg+xml",
-    "purpose": "any"
-  }
-]
+  "icons": [
+    {
+      "src": "/aslanka-super-center/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
