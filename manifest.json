@@ -9,5 +9,12 @@
   "orientation": "portrait",
   "background_color": "#101010",
   "theme_color": "#000000",
-  "lang": "si"
-}
+  "lang": "si",
+}"icons": [
+  {
+    "src": "/aslanka-super-center/icon.svg",
+    "sizes": "any",
+    "type": "image/svg+xml",
+    "purpose": "any"
+  }
+]
