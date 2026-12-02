@@ -390,7 +390,15 @@ function render(){
  document.getElementById('order').href='https://wa.me/94767381204?text='+encodeURIComponent(message);
 }
 </script>
-
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('/aslanka-super-center/sw.js', {
+      scope: '/aslanka-super-center/'
+    });
+  });
+}
+</script>
 </body>
 </html>
 
