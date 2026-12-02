@@ -45,29 +45,25 @@ footer{text-align:center;padding:20px;color:#d4af37}
 <h2 style="text-align:center">Our Products</h2>
 <section class="products" id="products">
 
-<div class="product">
-<div class="emoji">⌚</div>
+<div class="product" data-category="watches">
 <h3>Watches</h3>
 <p class="price">Rs. 2,500</p>
 <button onclick="add('Watch',2500)">Add to Cart</button>
 </div>
 
-<div class="product">
-<div class="emoji">🎁</div>
+<div class="product" data-category="gifts">
 <h3>Gift Items</h3>
 <p class="price">Rs. 1,500</p>
 <button onclick="add('Gift Item',1500)">Add to Cart</button>
 </div>
 
-<div class="product">
-<div class="emoji">👟</div>
+<div class="product" data-category="shoes">
 <h3>Shoes</h3>
 <p class="price">Rs. 3,500</p>
 <button onclick="add('Shoes',3500)">Add to Cart</button>
 </div>
 
-<div class="product">
-<div class="emoji">🏠</div>
+<div class="product" data-category="home">
 <h3>Home Items</h3>
 <p class="price">Rs. 5,000</p>
 <button onclick="add('Home Item',5000)">Add to Cart</button>
@@ -162,4 +158,13 @@ function render(){
   border-radius: 12px;
 }
 </style>
+ function showCategory(category) {
+  document.querySelectorAll('.product').forEach(product => {
+    if (category === 'all' || product.dataset.category === category) {
+      product.style.display = 'block';
+    } else {
+      product.style.display = 'none';
+    }
+  });
+}
 </script>
