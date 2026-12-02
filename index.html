@@ -405,7 +405,11 @@ function showCategory(category, button) {
     .forEach(btn => btn.classList.remove('active'));
 
   button.classList.add('active');
-}
+}<script>
+  if (typeof navigator.serviceWorker !== 'undefined') {
+    navigator.serviceWorker.register('sw.js')
+  }
+</script>
 
 function inquire(name) {
   const message =
